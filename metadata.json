@@ -1,0 +1,6 @@
+{
+  "name": "Valor Casino",
+  "description": "High-stakes luxury online casino lobby, player wallet, responsible gaming controls, and compliance officer admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
